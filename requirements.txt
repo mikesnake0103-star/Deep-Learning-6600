@@ -1,0 +1,14 @@
+# Tested with Python 3.11.16 in the conda env "dsan6600" (Apple M3 Pro; CPU, MPS and CUDA all work).
+torch==2.14.0
+numpy==2.4.6
+pandas==3.0.6
+h5py==3.16.0
+scipy==1.17.1
+matplotlib==3.11.2
+seaborn==0.13.2
+statsmodels==0.15.0
+requests>=2.31
+# notebooks
+jupyter
+nbconvert
+ipykernel

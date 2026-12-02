@@ -1,0 +1,4 @@
+,GRU,GWN no-graph,GWN full,from architecture,from graph,graph share of gain
+all 12 horizons,3.593,3.576,3.024,0.017,0.551,0.97
+60 min,4.465,4.438,3.48,0.027,0.958,0.973
+"60 min, congested",14.456,14.461,9.704,-0.005,4.757,1.001

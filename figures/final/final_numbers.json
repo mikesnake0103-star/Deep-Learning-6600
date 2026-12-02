@@ -1,0 +1,277 @@
+{
+ "results": {
+  "Persistence": {
+   "15 min MAE": 3.715,
+   "15 min RMSE": 7.471,
+   "15 min MAPE (%)": 8.944,
+   "30 min MAE": 4.619,
+   "30 min RMSE": 9.635,
+   "30 min MAPE (%)": 11.483,
+   "60 min MAE": 6.143,
+   "60 min RMSE": 12.611,
+   "60 min MAPE (%)": 15.685
+  },
+  "HA": {
+   "15 min MAE": 4.193,
+   "15 min RMSE": 7.862,
+   "15 min MAPE (%)": 13.061,
+   "30 min MAE": 4.193,
+   "30 min RMSE": 7.862,
+   "30 min MAPE (%)": 13.062,
+   "60 min MAE": 4.193,
+   "60 min RMSE": 7.862,
+   "60 min MAPE (%)": 13.062
+  },
+  "GRU": {
+   "15 min MAE": 2.994,
+   "15 min RMSE": 5.892,
+   "15 min MAPE (%)": 8.032,
+   "30 min MAE": 3.599,
+   "30 min RMSE": 7.276,
+   "30 min MAPE (%)": 10.325,
+   "60 min MAE": 4.465,
+   "60 min RMSE": 8.948,
+   "60 min MAPE (%)": 13.758
+  },
+  "GWN no-graph": {
+   "15 min MAE": 2.982,
+   "15 min RMSE": 5.91,
+   "15 min MAPE (%)": 7.918,
+   "30 min MAE": 3.584,
+   "30 min RMSE": 7.299,
+   "30 min MAPE (%)": 10.22,
+   "60 min MAE": 4.438,
+   "60 min RMSE": 8.975,
+   "60 min MAPE (%)": 13.713
+  },
+  "GWN full": {
+   "15 min MAE": 2.697,
+   "15 min RMSE": 5.157,
+   "15 min MAPE (%)": 7.059,
+   "30 min MAE": 3.069,
+   "30 min RMSE": 6.177,
+   "30 min MAPE (%)": 8.463,
+   "60 min MAE": 3.48,
+   "60 min RMSE": 7.233,
+   "60 min MAPE (%)": 9.991
+  }
+ },
+ "mae_delta_full_minus_gru": {
+  "15 min": {
+   "GWN full - GRU (mph)": -0.298,
+   "% change": -9.941
+  },
+  "30 min": {
+   "GWN full - GRU (mph)": -0.53,
+   "% change": -14.729
+  },
+  "60 min": {
+   "GWN full - GRU (mph)": -0.985,
+   "% change": -22.05
+  }
+ },
+ "mae_by_horizon": {
+  "Persistence": {
+   "5": 2.887,
+   "10": 3.353,
+   "15": 3.715,
+   "20": 4.036,
+   "25": 4.335,
+   "30": 4.619,
+   "35": 4.893,
+   "40": 5.156,
+   "45": 5.407,
+   "50": 5.656,
+   "55": 5.9,
+   "60": 6.143
+  },
+  "HA": {
+   "5": 4.193,
+   "10": 4.193,
+   "15": 4.193,
+   "20": 4.193,
+   "25": 4.193,
+   "30": 4.193,
+   "35": 4.193,
+   "40": 4.193,
+   "45": 4.193,
+   "50": 4.193,
+   "55": 4.193,
+   "60": 4.193
+  },
+  "GRU": {
+   "5": 2.381,
+   "10": 2.732,
+   "15": 2.994,
+   "20": 3.216,
+   "25": 3.414,
+   "30": 3.599,
+   "35": 3.77,
+   "40": 3.926,
+   "45": 4.072,
+   "50": 4.207,
+   "55": 4.338,
+   "60": 4.465
+  },
+  "GWN no-graph": {
+   "5": 2.37,
+   "10": 2.722,
+   "15": 2.982,
+   "20": 3.203,
+   "25": 3.399,
+   "30": 3.584,
+   "35": 3.752,
+   "40": 3.908,
+   "45": 4.051,
+   "50": 4.186,
+   "55": 4.315,
+   "60": 4.438
+  },
+  "GWN full": {
+   "5": 2.235,
+   "10": 2.511,
+   "15": 2.697,
+   "20": 2.846,
+   "25": 2.965,
+   "30": 3.069,
+   "35": 3.158,
+   "40": 3.237,
+   "45": 3.306,
+   "50": 3.367,
+   "55": 3.422,
+   "60": 3.48
+  }
+ },
+ "regime": [
+  {
+   "horizon": "15 min",
+   "regime": "congested (<40 mph)",
+   "share of targets": 0.124,
+   "Persistence": 7.341,
+   "HA": 12.899,
+   "GRU": 7.448,
+   "GWN no-graph": 7.35,
+   "GWN full": 6.364
+  },
+  {
+   "horizon": "15 min",
+   "regime": "free-flow (>=40 mph)",
+   "share of targets": 0.876,
+   "Persistence": 3.203,
+   "HA": 2.964,
+   "GRU": 2.366,
+   "GWN no-graph": 2.366,
+   "GWN full": 2.179
+  },
+  {
+   "horizon": "30 min",
+   "regime": "congested (<40 mph)",
+   "share of targets": 0.124,
+   "Persistence": 9.674,
+   "HA": 12.9,
+   "GRU": 10.182,
+   "GWN no-graph": 10.085,
+   "GWN full": 7.975
+  },
+  {
+   "horizon": "30 min",
+   "regime": "free-flow (>=40 mph)",
+   "share of targets": 0.876,
+   "Persistence": 3.905,
+   "HA": 2.964,
+   "GRU": 2.67,
+   "GWN no-graph": 2.666,
+   "GWN full": 2.377
+  },
+  {
+   "horizon": "60 min",
+   "regime": "congested (<40 mph)",
+   "share of targets": 0.124,
+   "Persistence": 13.418,
+   "HA": 12.905,
+   "GRU": 14.456,
+   "GWN no-graph": 14.461,
+   "GWN full": 9.704
+  },
+  {
+   "horizon": "60 min",
+   "regime": "free-flow (>=40 mph)",
+   "share of targets": 0.876,
+   "Persistence": 5.117,
+   "HA": 2.965,
+   "GRU": 3.056,
+   "GWN no-graph": 3.024,
+   "GWN full": 2.602
+  }
+ ],
+ "ablation": {
+  "all 12 horizons": {
+   "GRU": 3.593,
+   "GWN no-graph": 3.576,
+   "GWN full": 3.024,
+   "from architecture": 0.017,
+   "from graph": 0.551,
+   "graph share of gain": 0.97
+  },
+  "60 min": {
+   "GRU": 4.465,
+   "GWN no-graph": 4.438,
+   "GWN full": 3.48,
+   "from architecture": 0.027,
+   "from graph": 0.958,
+   "graph share of gain": 0.973
+  },
+  "60 min, congested": {
+   "GRU": 14.456,
+   "GWN no-graph": 14.461,
+   "GWN full": 9.704,
+   "from architecture": -0.005,
+   "from graph": 4.757,
+   "graph share of gain": 1.001
+  }
+ },
+ "cost": {
+  "GRU": {
+   "parameters": 51340,
+   "epochs trained": 40,
+   "best epoch": 40,
+   "sec / epoch": 27.323,
+   "train time (min)": 18.217,
+   "inference (s)": 3.841
+  },
+  "GWN no-graph": {
+   "parameters": 247724,
+   "epochs trained": 48,
+   "best epoch": 41,
+   "sec / epoch": 65.786,
+   "train time (min)": 52.639,
+   "inference (s)": 4.851
+  },
+  "GWN full": {
+   "parameters": 301016,
+   "epochs trained": 36,
+   "best epoch": 28,
+   "sec / epoch": 117.543,
+   "train time (min)": 70.533,
+   "inference (s)": 10.673
+  }
+ },
+ "qualitative": [
+  {
+   "case": "(b) sudden congestion onset",
+   "sensor_id": "716571",
+   "date": "2012-06-15 (Fri)",
+   "HA day MAE, 60 min": 2.57,
+   "GRU day MAE, 60 min": 3.32,
+   "GWN full day MAE, 60 min": 2.64
+  },
+  {
+   "case": "(c) right after network outage",
+   "sensor_id": "717461",
+   "date": "2012-06-18 (Mon)",
+   "HA day MAE, 60 min": 20.59,
+   "GRU day MAE, 60 min": 13.21,
+   "GWN full day MAE, 60 min": 8.38
+  }
+ ]
+}

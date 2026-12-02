@@ -1,0 +1,18 @@
+# data is not redistributed (no explicit license); see Project_check_in_1/data/README.md
+**/data/raw/
+**/data/processed/
+# training runs, predictions and model files (the three final checkpoints are whitelisted below)
+**/runs/
+*.npz
+*.pt
+!checkpoints/*/best.pt
+# files written next to the checkpoints by src.evaluate
+checkpoints/*/*
+!checkpoints/*/best.pt
+demo_output/
+# Python / Jupyter / OS
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+.Rhistory
