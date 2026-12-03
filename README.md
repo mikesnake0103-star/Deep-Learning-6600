@@ -9,8 +9,8 @@ We forecast traffic speed at 207 loop detectors on Los Angeles highways 5 to 60 
 * **Final report:** [final-report.md](final-report.md) ([problem](final-report.md#1-problem-motivation-and-success-criteria) · [data](final-report.md#2-data-and-what-the-eda-changed) · [evaluation](final-report.md#3-evaluation-protocol) · [models](final-report.md#4-models) · [results](final-report.md#5-results) · [ablation](final-report.md#6-ablation-is-it-the-graph) · [failure analysis](final-report.md#7-failure-analysis-across-the-project) · [limitations](final-report.md#8-limitations) · [reflection](final-report.md#9-reflection) · [next steps](final-report.md#10-next-steps) · [evidence index](final-report.md#12-evidence-index))
 * **Read first:** [notebooks/final_summary.ipynb](notebooks/final_summary.ipynb)
 * **Check-ins:** [1: problem, data, EDA](Project_check_in_1/check-in-1.md) → [2: GRU baseline](Project_check_in_2/check-in-2.md) → [3: Graph WaveNet + ablation](Project_check_in_3/check-in-3.md)
-* **Team:** TODO(Mike): names and roles
-* **Slides:** TODO(Mike): link · **Video:** TODO(Mike): link
+* **Team:** Mike Kwon, Jason Wang
+* **Slides:** Mike Kwon:
 
 ## Results (test split, 6,832 windows, masked MAE in mph)
 
